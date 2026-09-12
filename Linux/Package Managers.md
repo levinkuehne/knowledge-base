@@ -4,6 +4,7 @@
 | ---------- | ------------------------------------------------- |
 | Repository | Collection of packages for a linux distro/release |
 | Mirror     | A physical server, where the packages are located |
+
 # RHEL / Fedora / CentOS
 ## RPM - Red Hat Package Manager
 RPM is a package format and used for low-level installs, meaning it can only install a single **local** .rpm file at a time.
