@@ -1,3 +1,7 @@
+---
+title: Package Managers
+---
+
 # Terminology
 
 | Term       | Description                                       |

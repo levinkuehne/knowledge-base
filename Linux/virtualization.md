@@ -1,3 +1,7 @@
+---
+title: Virtualization
+---
+
 # Types of Hypervisors
 
 There are two types of hypervisors to distinguish.
