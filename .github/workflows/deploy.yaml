@@ -25,6 +25,7 @@ jobs:
           fetch-depth: 0
       - uses: quartz-community/action@v1
         with:
+          quartz-version: 5.5.0
           directory: .
 #          base-url: docs.kuehne.swiss
 
