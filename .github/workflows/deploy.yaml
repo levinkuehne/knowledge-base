@@ -27,7 +27,7 @@ jobs:
         with:
           quartz-version: 5.5.0
           directory: .
-#          base-url: docs.kuehne.swiss
+          base-url: docs.kuehne.swiss
 
   deploy:
     needs: build
