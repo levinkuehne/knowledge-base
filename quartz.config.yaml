@@ -1,0 +1,6 @@
+extends: default
+configuration:
+  pageTitle: Knowledge Base
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false
