@@ -61,6 +61,13 @@ command-here
 
 ## Content Guidelines
 
+- Add `title` Frontmatter to each file with the kebab-case file name as human readable title
+  - For example the file linux-kernel.md:
+  ```markdown
+  ---
+  title: Linux Kernel
+  ---
+  ```
 - Keep descriptions clear and concise
 - Use inline code (backticks) for command names, flags, and file formats
 - Use bold (**text**) for emphasis on important concepts
