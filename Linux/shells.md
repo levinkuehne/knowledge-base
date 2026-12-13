@@ -1,6 +1,6 @@
 # Shells
 ## sh - bourne shell
-The bourne shell (`sh`) is OG shell. On most of todays systems, it is not present anymore and just a symlink to another shell (`dash` for Debian/Ubuntu or mostly `bash`).
+The bourne shell (`sh`) is the OG shell. On most of todays systems, it is not present anymore and just a symlink to another shell (`dash` for Debian/Ubuntu or mostly `bash`).
 
 Today it's more seen as a **standard** than an implementation, meaning something like
 
